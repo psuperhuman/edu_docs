@@ -1,0 +1,2932 @@
+﻿[
+    {
+        "source_path":  "10/10th-Mathematics-Problems.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/10/10th-Mathematics-Problems.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\10\\10th-Mathematics-Problems.pdf",
+        "bytes":  3385579,
+        "sha256":  "b435769aba99cd949a82dd2e744b038842b3776bab81ad42b478bff88aa2c4d9",
+        "page_count":  253,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "10/10th-Mathematics.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/10/10th-Mathematics.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\10\\10th-Mathematics.pdf",
+        "bytes":  6854466,
+        "sha256":  "67e24d7df1f7a193c03b81b08100100514c9770b770685d21ea3504ba95aa328",
+        "page_count":  380,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "10/10th-Democratic-Politics-2.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/10/10th-Democratic-Politics-2.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\10\\10th-Democratic-Politics-2.pdf",
+        "bytes":  5782996,
+        "sha256":  "410e982b50dbeacfb97699c5767d608b3a9c8866c6a8e9fd9bcccf654d34c79e",
+        "page_count":  127,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "10/10th-Understanding-Economic-Development.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/10/10th-Understanding-Economic-Development.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\10\\10th-Understanding-Economic-Development.pdf",
+        "bytes":  2863530,
+        "sha256":  "2f9884d1e99584d32f8dca93c7354e84239dc708df711da826728e3a9d39d9d2",
+        "page_count":  106,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "10/10th-Contemporary-India-2.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/10/10th-Contemporary-India-2.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\10\\10th-Contemporary-India-2.pdf",
+        "bytes":  6619481,
+        "sha256":  "13d0ebb669a29417b90bd798e1eb9ba343d7b39f438ad5a3ee29cee18b9cb140",
+        "page_count":  104,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "10/10th-Indian-and-Contemporary-World-2.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/10/10th-Indian-and-Contemporary-World-2.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\10\\10th-Indian-and-Contemporary-World-2.pdf",
+        "bytes":  9481484,
+        "sha256":  "ee713f371a74ef33195252a161b23e369e3400eb0a5b6b4bf335f49285487d18",
+        "page_count":  197,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "11/11th-Political-Theory.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/11/11th-Political-Theory.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\11\\11th-Political-Theory.pdf",
+        "bytes":  3781734,
+        "sha256":  "9ed208653f67ba147df9950433f983278406cd8fd3eca946190f2239929ca495",
+        "page_count":  160,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "8/8th - Our Pasts Volume 1.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/8/8th%20-%20Our%20Pasts%20Volume%201.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\8\\8th - Our Pasts Volume 1.pdf",
+        "bytes":  6440956,
+        "sha256":  "333ef3438f9091835fa36df61020b2316dd545b23b4803578bd7b3ebefd6a516",
+        "page_count":  78,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "8/8th-Our-Pasts-3-Vol-2.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/8/8th-Our-Pasts-3-Vol-2.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\8\\8th-Our-Pasts-3-Vol-2.pdf",
+        "bytes":  6335943,
+        "sha256":  "1f7620ecd7b95a9099042299353d30c8fd92d96af8ee4a2a2e798ad5120ac333",
+        "page_count":  98,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "8/8th-Social-and-Political-Life.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/8/8th-Social-and-Political-Life.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\8\\8th-Social-and-Political-Life.pdf",
+        "bytes":  3753937,
+        "sha256":  "ca391184919328bf6967bfb44d7e54be027f32cb3cc455a9219a6dde073d60f3",
+        "page_count":  134,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "9/9th-Economics.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/9/9th-Economics.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\9\\9th-Economics.pdf",
+        "bytes":  2334343,
+        "sha256":  "b7b2dce33b293003415dc37d65689abd9784e9f0b661b9eb2e71b16551b6a24f",
+        "page_count":  68,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "8/8th-Geography.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/8/8th-Geography.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\8\\8th-Geography.pdf",
+        "bytes":  11100478,
+        "sha256":  "ddc1b45f6304f6bc976d193265622088936a8c6077fcdcba45356e4190b5d686",
+        "page_count":  77,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "10/10th-Science.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/10/10th-Science.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\10\\10th-Science.pdf",
+        "bytes":  17800111,
+        "sha256":  "7d0ab06a11a3048b76f59ed56bba683a0c30b1baca955ca362e17918db76dd40",
+        "page_count":  296,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "9/9th-Democratic-Politics.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/9/9th-Democratic-Politics.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\9\\9th-Democratic-Politics.pdf",
+        "bytes":  10486392,
+        "sha256":  "302a202f1df3c8f96508d8033e379bfcbe99ea4e1e4d4d233e8cb3c208e821d8",
+        "page_count":  114,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "9/9th-Indian-and-the-Contemporary-World-1.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/9/9th-Indian-and-the-Contemporary-World-1.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\9\\9th-Indian-and-the-Contemporary-World-1.pdf",
+        "bytes":  9491050,
+        "sha256":  "faba594423c2d60e067b83d75ab066f515cee2e8e9ab1c96277b72ff8b62b7e5",
+        "page_count":  172,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "9/9th-Science-Problems.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/9/9th-Science-Problems.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\9\\9th-Science-Problems.pdf",
+        "bytes":  7632283,
+        "sha256":  "c9e740075b5140bfd69a620d73a994d909b2b511c10819197c4b0c2fc1d62b78",
+        "page_count":  183,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh101.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh101.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh101.pdf",
+        "bytes":  114415,
+        "sha256":  "ac6951503753de46d700afa8ffe94955b216a089309bbfb47253f6350a8f14bf",
+        "page_count":  19,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh102.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh102.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh102.pdf",
+        "bytes":  272180,
+        "sha256":  "fb7a807e15da2dd1508102282b1915cce9906ab4ceef673bb92855dd482042a2",
+        "page_count":  18,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "9/9th-Contemporary-India.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/9/9th-Contemporary-India.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\9\\9th-Contemporary-India.pdf",
+        "bytes":  13360470,
+        "sha256":  "a82531108421ab5389b3bc0f8a0356c0fbd711b2b63b72d9775fc6f316aa040b",
+        "page_count":  73,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh103.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh103.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh103.pdf",
+        "bytes":  627471,
+        "sha256":  "6d343a4643ebefb2e1cdaa1b6840e9a0390a1e5bb95c716b270fb48d801ce8e2",
+        "page_count":  32,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh104.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh104.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh104.pdf",
+        "bytes":  692718,
+        "sha256":  "15a0d22b03d156afe21d8dc70f83eb07ce26e68bd4832dae4e9042316e885e6b",
+        "page_count":  23,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh105.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh105.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh105.pdf",
+        "bytes":  251273,
+        "sha256":  "724fbaa49edb4af89118409256da353194b750972161661a0edee5b0cb88c9da",
+        "page_count":  24,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh107.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh107.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh107.pdf",
+        "bytes":  620009,
+        "sha256":  "08eeeb7b9eb1a4dd78978862a9c4b62c2e823195754db38cc2055d2a854d940f",
+        "page_count":  18,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh106.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh106.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh106.pdf",
+        "bytes":  1081857,
+        "sha256":  "76b9be19d6fb0872ff94dde411c60b4201f58fb73aa263c480b2949bc8e16b1f",
+        "page_count":  38,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh108.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh108.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh108.pdf",
+        "bytes":  334371,
+        "sha256":  "7d13b2c1032501c5c73c80b97d4fb059a799ec4067e3d0e8029c1adf27990e21",
+        "page_count":  22,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh110.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh110.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh110.pdf",
+        "bytes":  129002,
+        "sha256":  "91ee94ca85a8fa40e7ce3005689e30e39b4d22a719a9971ba578cf2f5e59c92a",
+        "page_count":  10,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh109.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh109.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh109.pdf",
+        "bytes":  1181552,
+        "sha256":  "c62224d4607cb7f0b65da632a788a8a510ee0cdc9e7457c581c6788fecc3d8a0",
+        "page_count":  11,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh111.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh111.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh111.pdf",
+        "bytes":  79343,
+        "sha256":  "5aa245caa2fc832700b640df0c5591ddd800d86a0f2c26fb16fde3b2d486301f",
+        "page_count":  7,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "9/9th-Mathematics.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/9/9th-Mathematics.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\9\\9th-Mathematics.pdf",
+        "bytes":  12318878,
+        "sha256":  "90f60fd120fc5585f654eb1c26f5898f0e884d6f50ea11b6fcb7016ab2e4bea2",
+        "page_count":  356,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh113.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh113.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh113.pdf",
+        "bytes":  1001551,
+        "sha256":  "8ca08250ca08b52c4579fa679750b7ad53a29337cff78ec6ed3ad1cc30424b6c",
+        "page_count":  21,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh112.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh112.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh112.pdf",
+        "bytes":  687897,
+        "sha256":  "8bfd34243a843372a5b770f7e5b258c1b1619bd0b7e917a483e85fd3599ffaa3",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh114.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh114.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh114.pdf",
+        "bytes":  292695,
+        "sha256":  "b36b1a9a9f115011da3a9868c8ecd6ea2cc22cd0b9bc39dcb207b075b8de3970",
+        "page_count":  35,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh1a1.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh1a1.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh1a1.pdf",
+        "bytes":  110352,
+        "sha256":  "15520ba06da61e09acace44cd7fd35538675c00b0aef74635ec1eab5c3a15b4d",
+        "page_count":  21,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh115.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh115.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh115.pdf",
+        "bytes":  158902,
+        "sha256":  "68ff7bcef6ff835b45f0ea5449e40dcc95906bc22eea49fdc446ce42de283849",
+        "page_count":  18,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh1cc.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh1cc.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh1cc.pdf",
+        "bytes":  26328,
+        "sha256":  "d0f82569e2c9d6f5affef7724d6fa90a2e9a918b2bbb186b37ef7ebaa2eec761",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh1a2.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh1a2.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh1a2.pdf",
+        "bytes":  64612,
+        "sha256":  "7043313680eb71b2aa8e118e92e303e7854d84a58997c507412ecf1d3e0f0e10",
+        "page_count":  11,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh1an.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh1an.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh1an.pdf",
+        "bytes":  107882,
+        "sha256":  "539f9357ac838cee2387d3f45215fc5f676413c776bd635a20077bbd231a8f54",
+        "page_count":  20,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/10th-Mathematics.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/10th-Mathematics.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\10th-Mathematics.pdf",
+        "bytes":  6854466,
+        "sha256":  "67e24d7df1f7a193c03b81b08100100514c9770b770685d21ea3504ba95aa328",
+        "page_count":  380,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeep201.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeep201.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeep201.pdf",
+        "bytes":  102492,
+        "sha256":  "dcfd7ff6ca19ff8d9fd4eac0e141de17dc28de262cf481440403f9797e3162d2",
+        "page_count":  7,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Mathematics/jemh1ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Mathematics/jemh1ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Mathematics\\jemh1ps.pdf",
+        "bytes":  97247,
+        "sha256":  "b2a3727b48be5567166d323095d2358cb7eddca419cacbc08f0f77ec57aca103",
+        "page_count":  15,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeep204.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeep204.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeep204.pdf",
+        "bytes":  61302,
+        "sha256":  "942762f38b3e3726567926f1a119ecbae3245be7c6a37bbfa41ab1f659179aa9",
+        "page_count":  9,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeep205.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeep205.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeep205.pdf",
+        "bytes":  59827,
+        "sha256":  "ec7d77909570011b71f65bfc2442a27467e6f61038f740c7d28a260e133f30ca",
+        "page_count":  15,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeep202.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeep202.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeep202.pdf",
+        "bytes":  132590,
+        "sha256":  "c947f4b94b548f51edd35cb5a65e3f066f3c929e088dcfdacfde8ce005def3cd",
+        "page_count":  8,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeep203.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeep203.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeep203.pdf",
+        "bytes":  114061,
+        "sha256":  "3b560156d055fe16790c1c31554ffd5f511da400c33abf289ee9f72265efa51d",
+        "page_count":  19,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeep207.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeep207.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeep207.pdf",
+        "bytes":  237717,
+        "sha256":  "a4403b77ab11cad4676b2c3b2447c5850019c60b17efb98328bb48b19860aed4",
+        "page_count":  10,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeep206.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeep206.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeep206.pdf",
+        "bytes":  449083,
+        "sha256":  "e3e5db34f5861d90de5b810aae3041f2acd444ce4a1b752c4ee58beea6bc4fc3",
+        "page_count":  18,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeep208.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeep208.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeep208.pdf",
+        "bytes":  114603,
+        "sha256":  "cc0b4157114c6cde96796cf8bf892937567fdc270ee37ab231f16857e90ff103",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeep209.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeep209.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeep209.pdf",
+        "bytes":  196417,
+        "sha256":  "81eacd5e7b6f06b96b8f06f40bd646cea5289906cca163edc38e3d5406d78958",
+        "page_count":  12,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeep210.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeep210.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeep210.pdf",
+        "bytes":  94339,
+        "sha256":  "c34eafb1c352b7992cf7224f794c24e06947fc22deea861eda3ca152793eb2c4",
+        "page_count":  6,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeep212.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeep212.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeep212.pdf",
+        "bytes":  180474,
+        "sha256":  "840c010dbc6fb4c953553088ef82d0c3ff11461d39edd694ae5e91ca7b58aee0",
+        "page_count":  17,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeep211.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeep211.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeep211.pdf",
+        "bytes":  267687,
+        "sha256":  "e1275a2fd4a42afec395c58a3dbfb272135b1d7512cd5455294dd52654180a5b",
+        "page_count":  17,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeep213.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeep213.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeep213.pdf",
+        "bytes":  288915,
+        "sha256":  "f602e6f2cd20f1e160e4be50ec88451bd17bf873fcb4ca6f21297c8cf8b183d0",
+        "page_count":  29,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeep2an.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeep2an.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeep2an.pdf",
+        "bytes":  277895,
+        "sha256":  "2ff86c566d757e972e8e78b9ad6260240e8b10e81812adc225b39610541f9213",
+        "page_count":  21,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeep2cc.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeep2cc.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeep2cc.pdf",
+        "bytes":  365986,
+        "sha256":  "43a0b78ea3eafa147ed9abdb85ff6c59890aca7f44cd4d2a19101aa2c40f35c7",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeqp201.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeqp201.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeqp201.pdf",
+        "bytes":  361612,
+        "sha256":  "5ebf4aed4efb78efd493d0fc73bb7a215a3f69a9d96f0078982c997104f5ec88",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeep2ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeep2ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeep2ps.pdf",
+        "bytes":  641928,
+        "sha256":  "c09e55b7ae735a7f55f2ef40ab993e9c7ecb27aa46264e61a314cc8a06fcc78f",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc101.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc101.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc101.pdf",
+        "bytes":  2101654,
+        "sha256":  "78a79c84a015ca1f0e924de7625481c2053a0b729af36e7617e79235373b2ab1",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Maths Problems/jeqp202.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Maths%20Problems/jeqp202.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Maths Problems\\jeqp202.pdf",
+        "bytes":  497777,
+        "sha256":  "2451d1a25f09b556aff422a10543bece494bb514bdc01ed9607db8624a6a4be3",
+        "page_count":  18,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc102.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc102.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc102.pdf",
+        "bytes":  1656253,
+        "sha256":  "bc36949710853f84adaf656d83993ad32ff7d8caaaed29215ebc71b6fd5dc933",
+        "page_count":  20,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc103.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc103.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc103.pdf",
+        "bytes":  1865967,
+        "sha256":  "f440e739ef4aa676ac82c85c581f5b13ed7401c10cb710e4b19ebef39059d82f",
+        "page_count":  21,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc105.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc105.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc105.pdf",
+        "bytes":  1955672,
+        "sha256":  "2300f628a0cacd69097cdf0c08a00fc1bba656127aede4889131c3a55e9bccac",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc104.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc104.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc104.pdf",
+        "bytes":  2132572,
+        "sha256":  "6a055aefe378fbfc3ee0d7cf86efcb84b3c54fef30164c5cea4f800a3366fe74",
+        "page_count":  21,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc107.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc107.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc107.pdf",
+        "bytes":  1190284,
+        "sha256":  "9b98fd283c461efdc687b3ae686800417e89b51dad7084d9dabcd88ef59a2ca5",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc108.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc108.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc108.pdf",
+        "bytes":  5346087,
+        "sha256":  "159f2b0f709b55aa68945c5b5e61ddb06a9598cc59c8cfd940afc038681991ed",
+        "page_count":  15,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc110.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc110.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc110.pdf",
+        "bytes":  787990,
+        "sha256":  "fc3fc826a8aa4aa377fefa70e2ac9d7d1b9672cd4a92873ee18777d000ef9007",
+        "page_count":  27,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc109.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc109.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc109.pdf",
+        "bytes":  5158326,
+        "sha256":  "85ccb5aec72e78b434b40719bbe7097b699e290051cf5953e658b68a31eacea1",
+        "page_count":  18,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc111.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc111.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc111.pdf",
+        "bytes":  646831,
+        "sha256":  "71efea346780ab6af7669311967c9d5cb2c7c8395ab207b7626925db5d735e69",
+        "page_count":  12,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc112.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc112.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc112.pdf",
+        "bytes":  515576,
+        "sha256":  "fc1429982351f853fa050a9b1c89a325fe84ae897c55046774e73586fc5cc6b9",
+        "page_count":  24,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc106.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc106.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc106.pdf",
+        "bytes":  6589860,
+        "sha256":  "a966c32d4219a0ed18786bd81714db83a72d0e794d8ee60349a724884a32948d",
+        "page_count":  21,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc113.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc113.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc113.pdf",
+        "bytes":  909818,
+        "sha256":  "fb59e9a236382a166b7668a2de43c7b57e8388c136e9f7b0e32e231c8697aea2",
+        "page_count":  19,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc116.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc116.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc116.pdf",
+        "bytes":  672338,
+        "sha256":  "5dc72c2a3681e1213146390979a9b0793da5015a04ffcbdbdf01dc04c0bc26f4",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc1an.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc1an.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc1an.pdf",
+        "bytes":  62518,
+        "sha256":  "61a25ac4fb12e2085485b0ef83b3f8ea331e9d2b32ee64c7d247f1d211ad26b9",
+        "page_count":  3,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc114.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc114.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc114.pdf",
+        "bytes":  1980610,
+        "sha256":  "9bc203dda7ded66c197da924953b57aaaea941229e544363d27d6488f21cada6",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc1cc.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc1cc.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc1cc.pdf",
+        "bytes":  15618,
+        "sha256":  "cecca4f792463328ac0e0dad620108f36e7853dadfd5684aad61ba9ac9e0ec4e",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc1ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc1ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc1ps.pdf",
+        "bytes":  807881,
+        "sha256":  "01368fafbaeca50988f9c00d069d86bac46990dce3cea3170ec13114a3d4f263",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Contemporary India 2/jess101.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Contemporary%20India%202/jess101.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Contemporary India 2\\jess101.pdf",
+        "bytes":  518911,
+        "sha256":  "049d7f2285cdafb3d62c4c2117ff82f232e6c9961e5159883d02ab7f5703efda",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/jesc115.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/jesc115.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\jesc115.pdf",
+        "bytes":  4699337,
+        "sha256":  "adc0fbdc51c922aca292a4ff193abf0aa699443f2824d7e037fc17fcdd5f8084",
+        "page_count":  10,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Contemporary India 2/jess102.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Contemporary%20India%202/jess102.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Contemporary India 2\\jess102.pdf",
+        "bytes":  675633,
+        "sha256":  "6f5f58fad6d5f46dde8bd18bf41e169b87fcd6c191fd2419599c609daa9d050a",
+        "page_count":  9,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Contemporary India 2/jess103.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Contemporary%20India%202/jess103.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Contemporary India 2\\jess103.pdf",
+        "bytes":  1177040,
+        "sha256":  "012e7ec926672bec35b762919bd210fc45a0723dd18c272a005c60fd37596525",
+        "page_count":  11,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Contemporary India 2/jess104.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Contemporary%20India%202/jess104.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Contemporary India 2\\jess104.pdf",
+        "bytes":  1746798,
+        "sha256":  "5838c58576fc2fd9cd265967c45eb905a8288803ad8386feb757849e22ffaae4",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Contemporary India 2/jess105.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Contemporary%20India%202/jess105.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Contemporary India 2\\jess105.pdf",
+        "bytes":  857825,
+        "sha256":  "f4e2adcfad2cccd11772cc47c95250cdb7b20af414bf4fc8153ba58cc3c233a8",
+        "page_count":  15,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Contemporary India 2/jess106.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Contemporary%20India%202/jess106.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Contemporary India 2\\jess106.pdf",
+        "bytes":  712754,
+        "sha256":  "4bf1910d0a67a3dc53be90540c62040d787fe867d871dbab2734cc18c9c47212",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Contemporary India 2/jess1a1.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Contemporary%20India%202/jess1a1.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Contemporary India 2\\jess1a1.pdf",
+        "bytes":  81083,
+        "sha256":  "16574f9e7beb4ea45598c88af108f5ad5fcc00eaa8b4038260ad9c9c50f0c499",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Contemporary India 2/jess107.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Contemporary%20India%202/jess107.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Contemporary India 2\\jess107.pdf",
+        "bytes":  568791,
+        "sha256":  "9ec785fcded874e008a96c9c3099e56a2d3446c09e264e57068a3c16d5e01cec",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Contemporary India 2/jess1a2.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Contemporary%20India%202/jess1a2.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Contemporary India 2\\jess1a2.pdf",
+        "bytes":  150783,
+        "sha256":  "e12fd217af8e8bb44738aba80c0b6c1421f31c84c991b79e4cf8d36b1e60fe3f",
+        "page_count":  2,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Contemporary India 2/jess1a3.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Contemporary%20India%202/jess1a3.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Contemporary India 2\\jess1a3.pdf",
+        "bytes":  78267,
+        "sha256":  "bc4fa71fc73ac7db582376080f71aa114248b618a93600d0cf2ccef13e8f2e6d",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Contemporary India 2/jess1cc.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Contemporary%20India%202/jess1cc.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Contemporary India 2\\jess1cc.pdf",
+        "bytes":  21506,
+        "sha256":  "1fe74c90636ae74e31e095a0ba2c392607bec4f8dca76dfc6b72e9656a392cdf",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Contemporary India 2/jess1ap.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Contemporary%20India%202/jess1ap.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Contemporary India 2\\jess1ap.pdf",
+        "bytes":  148887,
+        "sha256":  "64f03b70fc4a9c2090a3522aa1d6f98b19cb00bf9b21caf3089be6c741140365",
+        "page_count":  5,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Contemporary India 2/jess1ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Contemporary%20India%202/jess1ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Contemporary India 2\\jess1ps.pdf",
+        "bytes":  272939,
+        "sha256":  "8cced3a94ef0984d1009281178bec404f0e6f1f8e34528062e92084e1d034e17",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Contemporary India 2/10th-Contemporary-India-2.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Contemporary%20India%202/10th-Contemporary-India-2.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Contemporary India 2\\10th-Contemporary-India-2.pdf",
+        "bytes":  6619481,
+        "sha256":  "13d0ebb669a29417b90bd798e1eb9ba343d7b39f438ad5a3ee29cee18b9cb140",
+        "page_count":  104,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Science/10th-Science.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Science/10th-Science.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Science\\10th-Science.pdf",
+        "bytes":  17800111,
+        "sha256":  "7d0ab06a11a3048b76f59ed56bba683a0c30b1baca955ca362e17918db76dd40",
+        "page_count":  296,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Democratic Politics - 2/jess401.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Democratic%20Politics%20-%202/jess401.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Democratic Politics - 2\\jess401.pdf",
+        "bytes":  898057,
+        "sha256":  "09792ce6684caba59e51c015c1103b3258823eae9bbcf3c7e4053d0b13414857",
+        "page_count":  12,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Democratic Politics - 2/jess402.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Democratic%20Politics%20-%202/jess402.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Democratic Politics - 2\\jess402.pdf",
+        "bytes":  917273,
+        "sha256":  "bd8cefda628135a12fdc1c536884054d17292762d65305e7a5fc0a09811f55c7",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Democratic Politics - 2/jess403.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Democratic%20Politics%20-%202/jess403.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Democratic Politics - 2\\jess403.pdf",
+        "bytes":  534189,
+        "sha256":  "d15d64e83d8a6eadbb9a330137e25e1ab54371c68ebfcb2b249ead992532e678",
+        "page_count":  10,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Democratic Politics - 2/jess405.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Democratic%20Politics%20-%202/jess405.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Democratic Politics - 2\\jess405.pdf",
+        "bytes":  680653,
+        "sha256":  "af666a9233467e9e8f4cc9d396a16b1a0a9bb1c3fd9438f3ba21b6cfa92cc563",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Democratic Politics - 2/jess406.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Democratic%20Politics%20-%202/jess406.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Democratic Politics - 2\\jess406.pdf",
+        "bytes":  1227870,
+        "sha256":  "4f2db6037c11b7e21d281412bca375c225a55f9ad701f1372c7156ab80d64f58",
+        "page_count":  18,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Democratic Politics - 2/jess407.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Democratic%20Politics%20-%202/jess407.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Democratic Politics - 2\\jess407.pdf",
+        "bytes":  595188,
+        "sha256":  "4890321e210d6a82dcf022c2f2e49f328a6eb91885977c91e181e0a5f7516979",
+        "page_count":  12,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Democratic Politics - 2/jess404.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Democratic%20Politics%20-%202/jess404.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Democratic Politics - 2\\jess404.pdf",
+        "bytes":  1419862,
+        "sha256":  "fb2d9d5fff2e17460651945605620888f3eefadd44f0e293ebce66bfc93db3e9",
+        "page_count":  18,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Democratic Politics - 2/jess4cc.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Democratic%20Politics%20-%202/jess4cc.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Democratic Politics - 2\\jess4cc.pdf",
+        "bytes":  30009,
+        "sha256":  "394b6a0cbda7a74a58615f237bbf55e2e05cd8975e011a9d6f9c610530297f0a",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Democratic Politics - 2/jess408.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Democratic%20Politics%20-%202/jess408.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Democratic Politics - 2\\jess408.pdf",
+        "bytes":  352370,
+        "sha256":  "e5624159654f4b78ce9bf98ab4cea3894710c767ed7cb5ad726feadc5ac8e24a",
+        "page_count":  12,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Democratic Politics - 2/jess4ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Democratic%20Politics%20-%202/jess4ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Democratic Politics - 2\\jess4ps.pdf",
+        "bytes":  961681,
+        "sha256":  "af81930238b27a27e1fe93416c124c45192a7ebc06790949dbc5a4e316dab422",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "9/9th-Science.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/9/9th-Science.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\9\\9th-Science.pdf",
+        "bytes":  35221023,
+        "sha256":  "6ebd0a14425fd6b5b38798a8c761c24300d01c08db6d07770cf98b41acafc259",
+        "page_count":  232,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Indian \u0026 Contemporary World 2/jess301.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Indian%20%26%20Contemporary%20World%202/jess301.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Indian \u0026 Contemporary World 2\\jess301.pdf",
+        "bytes":  941529,
+        "sha256":  "f568d2febafd6b34332b682d1e882cbc1729f53066efce6ee3e53706c22a7ad3",
+        "page_count":  26,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Indian \u0026 Contemporary World 2/jess303.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Indian%20%26%20Contemporary%20World%202/jess303.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Indian \u0026 Contemporary World 2\\jess303.pdf",
+        "bytes":  1507190,
+        "sha256":  "045188733e09adec48895a521238b3fc5182baa98b008b3d26d6feff0b96d758",
+        "page_count":  22,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Indian \u0026 Contemporary World 2/jess304.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Indian%20%26%20Contemporary%20World%202/jess304.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Indian \u0026 Contemporary World 2\\jess304.pdf",
+        "bytes":  1105770,
+        "sha256":  "6dbe7f05d86620a830ca06dbd9fe2ac97c941c6eb85a6d6b2eb63a1813f2f57d",
+        "page_count":  26,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Indian \u0026 Contemporary World 2/jess302.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Indian%20%26%20Contemporary%20World%202/jess302.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Indian \u0026 Contemporary World 2\\jess302.pdf",
+        "bytes":  1395072,
+        "sha256":  "c790824f53ebfaa58aa9b908639a8856a0c1ee7099057dec09e677e4c5b1869d",
+        "page_count":  24,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Democratic Politics - 2/10th-Democratic-Politics-2.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Democratic%20Politics%20-%202/10th-Democratic-Politics-2.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Democratic Politics - 2\\10th-Democratic-Politics-2.pdf",
+        "bytes":  5782996,
+        "sha256":  "410e982b50dbeacfb97699c5767d608b3a9c8866c6a8e9fd9bcccf654d34c79e",
+        "page_count":  127,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Indian \u0026 Contemporary World 2/jess306.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Indian%20%26%20Contemporary%20World%202/jess306.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Indian \u0026 Contemporary World 2\\jess306.pdf",
+        "bytes":  1481872,
+        "sha256":  "ba476cfd5785228f1b0cfd8d5d98ea6b671dc1c5224d020c8d4a05c48e3d2aaa",
+        "page_count":  24,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Indian \u0026 Contemporary World 2/jess308.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Indian%20%26%20Contemporary%20World%202/jess308.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Indian \u0026 Contemporary World 2\\jess308.pdf",
+        "bytes":  618606,
+        "sha256":  "586e624087556ff371d7cfde6fd050da3c3e09961cdbd829a91b267035393f6e",
+        "page_count":  12,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Indian \u0026 Contemporary World 2/jess305.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Indian%20%26%20Contemporary%20World%202/jess305.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Indian \u0026 Contemporary World 2\\jess305.pdf",
+        "bytes":  1714174,
+        "sha256":  "b50951b604b08fecd6f500d827508c2cf281e0dd073d1b37e4d5affe59042eb7",
+        "page_count":  24,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Indian \u0026 Contemporary World 2/jess3cc.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Indian%20%26%20Contemporary%20World%202/jess3cc.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Indian \u0026 Contemporary World 2\\jess3cc.pdf",
+        "bytes":  22622,
+        "sha256":  "f665c741e0eda10777c196fb988cb8b0dd20e8b7db298c60bcb8b10a8ba3ebd5",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Indian \u0026 Contemporary World 2/jess307.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Indian%20%26%20Contemporary%20World%202/jess307.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Indian \u0026 Contemporary World 2\\jess307.pdf",
+        "bytes":  975559,
+        "sha256":  "dacfb1a99c0a49920a49e8fef0042b065ec19b9b9a8161ae6f60fd1288648886",
+        "page_count":  24,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Indian \u0026 Contemporary World 2/jess3ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Indian%20%26%20Contemporary%20World%202/jess3ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Indian \u0026 Contemporary World 2\\jess3ps.pdf",
+        "bytes":  680089,
+        "sha256":  "4a2fc95ace7a495b211f56e84aacc75fe8cbfb6fd3bd7d9f6dd3ec3f98dfe947",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Understanding Economic Development/jess202.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Understanding%20Economic%20Development/jess202.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Understanding Economic Development\\jess202.pdf",
+        "bytes":  488325,
+        "sha256":  "e7d19744f24ccd6c64e20320412db0866c0f79b353d47654a50605ffc032e0e2",
+        "page_count":  20,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Understanding Economic Development/jess201.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Understanding%20Economic%20Development/jess201.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Understanding Economic Development\\jess201.pdf",
+        "bytes":  501355,
+        "sha256":  "426dd29954173cd330c6618aa7a8b6b87c3321b3babcceec0c8ab953338a9ec1",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Understanding Economic Development/10th-Understanding-Economic-Development.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Understanding%20Economic%20Development/10th-Understanding-Economic-Development.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Understanding Economic Development\\10th-Understanding-Economic-Development.pdf",
+        "bytes":  2863530,
+        "sha256":  "2f9884d1e99584d32f8dca93c7354e84239dc708df711da826728e3a9d39d9d2",
+        "page_count":  106,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Understanding Economic Development/jess203.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Understanding%20Economic%20Development/jess203.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Understanding Economic Development\\jess203.pdf",
+        "bytes":  585825,
+        "sha256":  "0828877b3ffd5d31575c8d4f4bd8d14ef4c8b21d5cc140d743131488e2ad234d",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Understanding Economic Development/jess204.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Understanding%20Economic%20Development/jess204.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Understanding Economic Development\\jess204.pdf",
+        "bytes":  762386,
+        "sha256":  "6c0de4aa9ebb64e7318445437adda0b2feebaefad5a8b42b3dd44d54634f4efe",
+        "page_count":  20,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Understanding Economic Development/jess2cc.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Understanding%20Economic%20Development/jess2cc.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Understanding Economic Development\\jess2cc.pdf",
+        "bytes":  31090,
+        "sha256":  "86a466062a4aad61f71a355c81ecd0e35b3262ec802de652a1185d1a8289d4f6",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Understanding Economic Development/jess2ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Understanding%20Economic%20Development/jess2ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Understanding Economic Development\\jess2ps.pdf",
+        "bytes":  847967,
+        "sha256":  "2d3cf9cad2251e7784c8327992d9be3152e413e36e4424adb1dba83292eaf25b",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Understanding Economic Development/jess205.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Understanding%20Economic%20Development/jess205.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Understanding Economic Development\\jess205.pdf",
+        "bytes":  602385,
+        "sha256":  "db4602144d516989e31d5b860cba41861e68be9353be20736efb657de753f259",
+        "page_count":  19,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/11/Political Theory/keps101.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/11/Political%20Theory/keps101.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\11\\Political Theory\\keps101.pdf",
+        "bytes":  395840,
+        "sha256":  "664156efeaccb4d5c398425b661a4e0772765fdb1384fa0edea96d6af8f94b30",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/11/Political Theory/keps102.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/11/Political%20Theory/keps102.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\11\\Political Theory\\keps102.pdf",
+        "bytes":  612452,
+        "sha256":  "d16ba69abbf5cde43f25b0f9ae3a53022bf107928e47b58ac958ca3bf33a6082",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/11/Political Theory/keps103.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/11/Political%20Theory/keps103.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\11\\Political Theory\\keps103.pdf",
+        "bytes":  871116,
+        "sha256":  "075a71244182e1eb2b958f0ceb7285a71d37f7908d6d6cb2588e23d4d2358095",
+        "page_count":  22,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/11/Political Theory/keps105.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/11/Political%20Theory/keps105.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\11\\Political Theory\\keps105.pdf",
+        "bytes":  546639,
+        "sha256":  "f8cca073c25e5240c52406e426fc17c50511383706adece9f2762e1581a88a73",
+        "page_count":  12,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/11/Political Theory/keps104.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/11/Political%20Theory/keps104.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\11\\Political Theory\\keps104.pdf",
+        "bytes":  497688,
+        "sha256":  "c1d948a68e2872665dec51ed2c73afbf21e6fd4be63b2c30266070494745d46b",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/11/Political Theory/11th-Political-Theory.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/11/Political%20Theory/11th-Political-Theory.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\11\\Political Theory\\11th-Political-Theory.pdf",
+        "bytes":  3781734,
+        "sha256":  "9ed208653f67ba147df9950433f983278406cd8fd3eca946190f2239929ca495",
+        "page_count":  160,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/11/Political Theory/keps106.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/11/Political%20Theory/keps106.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\11\\Political Theory\\keps106.pdf",
+        "bytes":  665438,
+        "sha256":  "933aebe05c35c6a301e54fe86e8f4dbc7b502e3536de63b62e2dd170a09e9360",
+        "page_count":  18,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/11/Political Theory/keps107.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/11/Political%20Theory/keps107.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\11\\Political Theory\\keps107.pdf",
+        "bytes":  589534,
+        "sha256":  "95ca7a8cdaa713441f291f81fd4c8d0c3605d766ef1b2cd8980c55d6e5d937b3",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/11/Political Theory/keps109.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/11/Political%20Theory/keps109.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\11\\Political Theory\\keps109.pdf",
+        "bytes":  654243,
+        "sha256":  "458d83a68713afb2abda33e8c217915bc11d1f612e97030bc80ec7551b3a0ff2",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/11/Political Theory/keps1cc.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/11/Political%20Theory/keps1cc.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\11\\Political Theory\\keps1cc.pdf",
+        "bytes":  20314,
+        "sha256":  "b3111783216166aea414e6b5ce35b4a7c8d961a7e6fc7a8bd37b4e9c007c48b4",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/11/Political Theory/keps110.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/11/Political%20Theory/keps110.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\11\\Political Theory\\keps110.pdf",
+        "bytes":  619093,
+        "sha256":  "8301f163f78a0f174cd77545fb131dc644665f29eb2555610fe9aa4544130488",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/11/Political Theory/keps108.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/11/Political%20Theory/keps108.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\11\\Political Theory\\keps108.pdf",
+        "bytes":  466373,
+        "sha256":  "834fa910d414e26544f62db586456d198193fef02744e548952711da35324f68",
+        "page_count":  18,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/11/Political Theory/keps1ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/11/Political%20Theory/keps1ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\11\\Political Theory\\keps1ps.pdf",
+        "bytes":  123597,
+        "sha256":  "862a508d683baa7a99e11abf45f1045fa051859f46d42a98e8675fc09b30ce61",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc101.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc101.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc101.pdf",
+        "bytes":  1220305,
+        "sha256":  "c534a667e7187e09a7a000a01b29809a257abaddaf2cfd4b41d8247044532e1e",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc102.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc102.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc102.pdf",
+        "bytes":  2023494,
+        "sha256":  "1c85a501d593c6cd7ef404531d725a99d365f339c81b9790770aeed7cf461a8f",
+        "page_count":  15,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc104.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc104.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc104.pdf",
+        "bytes":  830699,
+        "sha256":  "65a43c6a05a522be088af4448b8f630a2f21f85c355a144d6daaa3095ed7bd8a",
+        "page_count":  12,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc103.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc103.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc103.pdf",
+        "bytes":  1107143,
+        "sha256":  "24e9f347064395b6c34d7f4645d51d053df181e8e1341eee05ed446fb07a6d6a",
+        "page_count":  12,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc105.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc105.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc105.pdf",
+        "bytes":  634079,
+        "sha256":  "9ddcc560c14b9815744331fb772d03494343ea459dc82ab902e79ef9da1f28f3",
+        "page_count":  8,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/10/Social Science/Indian \u0026 Contemporary World 2/10th-Indian-and-Contemporary-World-2.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/10/Social%20Science/Indian%20%26%20Contemporary%20World%202/10th-Indian-and-Contemporary-World-2.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\10\\Social Science\\Indian \u0026 Contemporary World 2\\10th-Indian-and-Contemporary-World-2.pdf",
+        "bytes":  9481484,
+        "sha256":  "ee713f371a74ef33195252a161b23e369e3400eb0a5b6b4bf335f49285487d18",
+        "page_count":  197,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc106.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc106.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc106.pdf",
+        "bytes":  1566970,
+        "sha256":  "971fdd9ff87cbc5390903e26a9f60ce08a34fa39adbb442817668f3dc8a53081",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc109.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc109.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc109.pdf",
+        "bytes":  1673956,
+        "sha256":  "d8273e363f161f420905fd3aaa0004ca9c558afe992895705cbaa7f9a3ea6f43",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc107.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc107.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc107.pdf",
+        "bytes":  2537726,
+        "sha256":  "f4a20820d373dfafac8d638a43a850087c26df7afa166ac589cc0ca3856093da",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc108.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc108.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc108.pdf",
+        "bytes":  2003465,
+        "sha256":  "9bd659b5eb049895b3da4a28b8df54b3ea76c6d5bf20e52def42c6e3785aaf24",
+        "page_count":  10,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc110.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc110.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc110.pdf",
+        "bytes":  2050065,
+        "sha256":  "c03c0fc1c413f32a196b698ee838a29d9a581b20fcb69f4a06a634a40f9a4c76",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc112.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc112.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc112.pdf",
+        "bytes":  2363322,
+        "sha256":  "cffd89523db89fd8fc1709868b560ac7df0ee0a89e856070b44c8f32f17a2a25",
+        "page_count":  12,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc111.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc111.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc111.pdf",
+        "bytes":  2980073,
+        "sha256":  "ecee4c45d7575d89b90c0afac18f3fb3779491db27faec14fda77c44383fb310",
+        "page_count":  20,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc113.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc113.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc113.pdf",
+        "bytes":  2580518,
+        "sha256":  "e8a359c15155a38ca725eb5a47285daaf28ff990ef8e35c6014adff7b80363a9",
+        "page_count":  15,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc114.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc114.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc114.pdf",
+        "bytes":  2558930,
+        "sha256":  "e8f7e8e7784b8a4ce5e77819a165b22a1c47ed1072e42517251bbb2d9b6ebb49",
+        "page_count":  12,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc115.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc115.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc115.pdf",
+        "bytes":  1617521,
+        "sha256":  "4b90324e918d0675e2f3f72324faa667d18a2786970a4f17847151b677fd735d",
+        "page_count":  15,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc116.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc116.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc116.pdf",
+        "bytes":  1423682,
+        "sha256":  "e13310a4835315bed227cc104a07bc1597f187d4764b2bb21feaa8e85b928ff4",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc1in.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc1in.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc1in.pdf",
+        "bytes":  154971,
+        "sha256":  "f74ba1654212a7f0e7945a35a4137a9d6f65d37b3cabd61bd8f3b70d62a84424",
+        "page_count":  4,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc1ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc1ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc1ps.pdf",
+        "bytes":  175691,
+        "sha256":  "e7a8aedf97d0e652f5bfaf6143f808141f2880a47b8aa55aa74e5791e6049769",
+        "page_count":  2,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc118.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc118.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc118.pdf",
+        "bytes":  1850774,
+        "sha256":  "bfe46d60cdb12fbfff89507701cde7550df10e2ade1cbb5284ca3098fe659fbb",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/hesc117.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/hesc117.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\hesc117.pdf",
+        "bytes":  4066166,
+        "sha256":  "66ad2e34696df81ac4e5a4656eb43df1253bffdd5ae1c89aef9359cb8ecb788e",
+        "page_count":  24,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/8th - Our Pasts Volume 1.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/8th%20-%20Our%20Pasts%20Volume%201.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\8th - Our Pasts Volume 1.pdf",
+        "bytes":  6440956,
+        "sha256":  "333ef3438f9091835fa36df61020b2316dd545b23b4803578bd7b3ebefd6a516",
+        "page_count":  78,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/8th-Science.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/8th-Science.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\8th-Science.pdf",
+        "bytes":  18841638,
+        "sha256":  "2cd1b3cb312bb84caf82d029ebde7527169463089078de5529b977bf58c24066",
+        "page_count":  258,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/8th-Our-Pasts-3-Vol-2.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/8th-Our-Pasts-3-Vol-2.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\8th-Our-Pasts-3-Vol-2.pdf",
+        "bytes":  6335943,
+        "sha256":  "1f7620ecd7b95a9099042299353d30c8fd92d96af8ee4a2a2e798ad5120ac333",
+        "page_count":  98,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Geography/hess401.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Geography/hess401.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Geography\\hess401.pdf",
+        "bytes":  1349312,
+        "sha256":  "82da4f583f38ae9831d14f71c4c21629f286a09ea2a7e65be844dfda7a75544c",
+        "page_count":  8,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Geography/hess402.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Geography/hess402.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Geography\\hess402.pdf",
+        "bytes":  2259817,
+        "sha256":  "026b1db0c9aa5592ae71dca9d75c3c40b6fc52a050b24c91724ba0b6f2048b67",
+        "page_count":  15,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/8th-Social-and-Political-Life.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/8th-Social-and-Political-Life.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\8th-Social-and-Political-Life.pdf",
+        "bytes":  3753937,
+        "sha256":  "ca391184919328bf6967bfb44d7e54be027f32cb3cc455a9219a6dde073d60f3",
+        "page_count":  134,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Science/8th-Science.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Science/8th-Science.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Science\\8th-Science.pdf",
+        "bytes":  18841638,
+        "sha256":  "2cd1b3cb312bb84caf82d029ebde7527169463089078de5529b977bf58c24066",
+        "page_count":  258,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Geography/hess404.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Geography/hess404.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Geography\\hess404.pdf",
+        "bytes":  1515461,
+        "sha256":  "e5ad0cebaf0e11474344c1bc46038e4b371479aea2f3c7deb51045a9fec61729",
+        "page_count":  10,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/8th-Geography.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/8th-Geography.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\8th-Geography.pdf",
+        "bytes":  11100478,
+        "sha256":  "ddc1b45f6304f6bc976d193265622088936a8c6077fcdcba45356e4190b5d686",
+        "page_count":  77,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Geography/hess4ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Geography/hess4ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Geography\\hess4ps.pdf",
+        "bytes":  1045359,
+        "sha256":  "7188af944a2b4fcbd3b38582443fea979b93900cbc48a38dfd5f8fdfb9b472c6",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Geography/hess405.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Geography/hess405.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Geography\\hess405.pdf",
+        "bytes":  2496299,
+        "sha256":  "faa2aa5ba991a8f95320130cf46d5f47be0a2ae2877ed44387027a2b7539bf98",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Our Pasts 3 - Vol 1/hess101.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Our%20Pasts%203%20-%20Vol%201/hess101.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Our Pasts 3 - Vol 1\\hess101.pdf",
+        "bytes":  838258,
+        "sha256":  "726bd12ebbf3c948b31ab5831101cb7f1ce9712ee44e170a3203c833036e4380",
+        "page_count":  8,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Our Pasts 3 - Vol 1/hess103.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Our%20Pasts%203%20-%20Vol%201/hess103.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Our Pasts 3 - Vol 1\\hess103.pdf",
+        "bytes":  1315964,
+        "sha256":  "067af4364c7c02c0a987db41a9bb6a004af80543685f41adb3f52afde9517e55",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Geography/hess406.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Geography/hess406.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Geography\\hess406.pdf",
+        "bytes":  3254874,
+        "sha256":  "8cc070dc3cadb6479ea7bdfb39e9467c2e537294be3689834fdc790be5c620f8",
+        "page_count":  11,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Our Pasts 3 - Vol 1/hess104.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Our%20Pasts%203%20-%20Vol%201/hess104.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Our Pasts 3 - Vol 1\\hess104.pdf",
+        "bytes":  1141233,
+        "sha256":  "d06cccd44699eba52158413f84ec19ccbb627a1207682447aae7081e5819753e",
+        "page_count":  12,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Our Pasts 3 - Vol 1/hess102.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Our%20Pasts%203%20-%20Vol%201/hess102.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Our Pasts 3 - Vol 1\\hess102.pdf",
+        "bytes":  1316623,
+        "sha256":  "3c21d098b05cecad46dad7ed6e26d22c2e4aec65f1efabd3892221e21fbbc3a4",
+        "page_count":  17,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Geography/hess403.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Geography/hess403.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Geography\\hess403.pdf",
+        "bytes":  5712787,
+        "sha256":  "2cfa745bd705dafb2cee7ad30ced4d78d2c1a30378838eafbe778fb53083f938",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Our Pasts 3 - Vol 1/hess105.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Our%20Pasts%203%20-%20Vol%201/hess105.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Our Pasts 3 - Vol 1\\hess105.pdf",
+        "bytes":  1446754,
+        "sha256":  "0b338cf2619ad4cc9bd853be5c04389977c968a8ba77553679a90e4d63792290",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Our Pasts 3 - Vol 1/hess106.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Our%20Pasts%203%20-%20Vol%201/hess106.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Our Pasts 3 - Vol 1\\hess106.pdf",
+        "bytes":  1490491,
+        "sha256":  "168c69dd424b55b930bef29fc8cc1d6ffc00f430cc705dee39a87293de513f15",
+        "page_count":  15,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Our pasts 3 - Vol 2/hess201.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Our%20pasts%203%20-%20Vol%202/hess201.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Our pasts 3 - Vol 2\\hess201.pdf",
+        "bytes":  784584,
+        "sha256":  "b08a9af74359a5edfc940ed5022dcf2faeaaa194584af724defea4c909406e1c",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Our pasts 3 - Vol 2/hess202.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Our%20pasts%203%20-%20Vol%202/hess202.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Our pasts 3 - Vol 2\\hess202.pdf",
+        "bytes":  998405,
+        "sha256":  "98a61eaa644ea21518471512cc6761853f75c0923bec62e5ea16e0ac129df081",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Our pasts 3 - Vol 2/hess203.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Our%20pasts%203%20-%20Vol%202/hess203.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Our pasts 3 - Vol 2\\hess203.pdf",
+        "bytes":  1200455,
+        "sha256":  "819ba6372fbc0a424cae61ff3b78e4366e0e863e991c28948bd0ecf16ece0c04",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Our pasts 3 - Vol 2/hess205.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Our%20pasts%203%20-%20Vol%202/hess205.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Our pasts 3 - Vol 2\\hess205.pdf",
+        "bytes":  1610121,
+        "sha256":  "fdd92995781d3f9c5afc0e9aaa8f0fbac10abcc16aaa2f7475c4028ea86ccd90",
+        "page_count":  19,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Our pasts 3 - Vol 2/hess204.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Our%20pasts%203%20-%20Vol%202/hess204.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Our pasts 3 - Vol 2\\hess204.pdf",
+        "bytes":  1906879,
+        "sha256":  "859777d342dfd1aa2e7027d92a85e630916de485540d32aa0f735d7e52e3f8d7",
+        "page_count":  18,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Our pasts 3 - Vol 2/hess2ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Our%20pasts%203%20-%20Vol%202/hess2ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Our pasts 3 - Vol 2\\hess2ps.pdf",
+        "bytes":  281396,
+        "sha256":  "730b885ea93d5c117e4c8fb1e430ef2d05a65f3d5df427692f06a8f6ec73d673",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Our pasts 3 - Vol 2/8th-Our-Pasts-3-Vol-2.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Our%20pasts%203%20-%20Vol%202/8th-Our-Pasts-3-Vol-2.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Our pasts 3 - Vol 2\\8th-Our-Pasts-3-Vol-2.pdf",
+        "bytes":  6335943,
+        "sha256":  "1f7620ecd7b95a9099042299353d30c8fd92d96af8ee4a2a2e798ad5120ac333",
+        "page_count":  98,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Our pasts 3 - Vol 2/hess206.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Our%20pasts%203%20-%20Vol%202/hess206.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Our pasts 3 - Vol 2\\hess206.pdf",
+        "bytes":  1160672,
+        "sha256":  "b983a28bfc030939e289043f4b3d81994d9a1438e54214e487fbe4ff1e207cf5",
+        "page_count":  15,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Social \u0026 Political Life/hess301.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Social%20%26%20Political%20Life/hess301.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Social \u0026 Political Life\\hess301.pdf",
+        "bytes":  615090,
+        "sha256":  "0e651edc6a9b69a70a403c7bff2b1cc69dc76f8a195d0136aea8c4044e249a4d",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Social \u0026 Political Life/hess302.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Social%20%26%20Political%20Life/hess302.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Social \u0026 Political Life\\hess302.pdf",
+        "bytes":  289487,
+        "sha256":  "a8cd4cb7a843a75b8c4b6e24204eed3c4f2104e1b0fe5b118d5dfa79aaa98346",
+        "page_count":  10,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Social \u0026 Political Life/hess303.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Social%20%26%20Political%20Life/hess303.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Social \u0026 Political Life\\hess303.pdf",
+        "bytes":  312427,
+        "sha256":  "a9052c8dc7c548c6edd82e70cccdd88df9849fc3035a3538d215555e797fe1b3",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Geography/8th-Geography.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Geography/8th-Geography.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Geography\\8th-Geography.pdf",
+        "bytes":  11100478,
+        "sha256":  "ddc1b45f6304f6bc976d193265622088936a8c6077fcdcba45356e4190b5d686",
+        "page_count":  77,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Social \u0026 Political Life/hess305.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Social%20%26%20Political%20Life/hess305.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Social \u0026 Political Life\\hess305.pdf",
+        "bytes":  386387,
+        "sha256":  "ce3e1e7f72593071062240436dc05c1ac394746353ca0939927e0bbcc133d0f8",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Social \u0026 Political Life/hess304.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Social%20%26%20Political%20Life/hess304.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Social \u0026 Political Life\\hess304.pdf",
+        "bytes":  1450511,
+        "sha256":  "3f00b9a65387c8fb8a1d31ca72075d8c6f421dd39e3978ad068f3c28e1bb2629",
+        "page_count":  10,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Social \u0026 Political Life/hess307.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Social%20%26%20Political%20Life/hess307.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Social \u0026 Political Life\\hess307.pdf",
+        "bytes":  668178,
+        "sha256":  "cd1a5cac5b2c1c42d329321ea56d1413bc2575bf078848e7cbd23a0a9bf3bf2f",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Social \u0026 Political Life/hess306.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Social%20%26%20Political%20Life/hess306.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Social \u0026 Political Life\\hess306.pdf",
+        "bytes":  529928,
+        "sha256":  "7502a0e3e91e30b7b80ad75274afcdf4a9e7c9965e936e4a3685afe530adc956",
+        "page_count":  12,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Social \u0026 Political Life/hess308.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Social%20%26%20Political%20Life/hess308.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Social \u0026 Political Life\\hess308.pdf",
+        "bytes":  1403819,
+        "sha256":  "a9f64b8efa338d363df7a5d9f0daf2d0d3530c43e4a631870e992b8814bd5241",
+        "page_count":  10,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Social \u0026 Political Life/hess309.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Social%20%26%20Political%20Life/hess309.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Social \u0026 Political Life\\hess309.pdf",
+        "bytes":  417576,
+        "sha256":  "bb94d9414e6e434fde9c828d11c51eb173bb1768eefb33141b1d237dba9923bf",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Social \u0026 Political Life/hess310.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Social%20%26%20Political%20Life/hess310.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Social \u0026 Political Life\\hess310.pdf",
+        "bytes":  878778,
+        "sha256":  "dd70b4b26ac6ef5c89a616914222afb56028175dc8d0858d2360e172ba468b7a",
+        "page_count":  15,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Social \u0026 Political Life/hess3ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Social%20%26%20Political%20Life/hess3ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Social \u0026 Political Life\\hess3ps.pdf",
+        "bytes":  27660,
+        "sha256":  "ea195d1a48c342759cd1c31506366d3a09dd128d1e31953437ee8508faf5cf5b",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh102.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh102.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh102.pdf",
+        "bytes":  277628,
+        "sha256":  "2db926fe2a7848e7b87ec7e6f64608a8461a2b8f0aa90fbe612d1af516b78c68",
+        "page_count":  23,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Social \u0026 Political Life/8th-Social-and-Political-Life.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Social%20%26%20Political%20Life/8th-Social-and-Political-Life.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Social \u0026 Political Life\\8th-Social-and-Political-Life.pdf",
+        "bytes":  3753937,
+        "sha256":  "ca391184919328bf6967bfb44d7e54be027f32cb3cc455a9219a6dde073d60f3",
+        "page_count":  134,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh104.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh104.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh104.pdf",
+        "bytes":  412941,
+        "sha256":  "cb62a816055678b5d7c8f3a61fd67ebca6327ffc2029f3095ea71c64e3a2c337",
+        "page_count":  12,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh105.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh105.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh105.pdf",
+        "bytes":  208836,
+        "sha256":  "ada0a558f757e32ddefe59e89e54e90f46eae8fa6419db60c8b65d4b2a209469",
+        "page_count":  11,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh103.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh103.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh103.pdf",
+        "bytes":  824902,
+        "sha256":  "41cc0d77053a549a7a9ebdf6dc7b69248ba08cef39ad00ffa2f9bd62be7e62a1",
+        "page_count":  15,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh106.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh106.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh106.pdf",
+        "bytes":  600050,
+        "sha256":  "ee202ca3f2f83b857a809804c4ef0be7ce69536381af8acc4bc6aa819d3a84bf",
+        "page_count":  20,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh107.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh107.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh107.pdf",
+        "bytes":  644931,
+        "sha256":  "3b02967b67f181e724b267beec65979b467ea146b8eba7473d5fc80c5736158e",
+        "page_count":  26,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/8/Social Science/Our Pasts 3 - Vol 1/hess1ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/8/Social%20Science/Our%20Pasts%203%20-%20Vol%201/hess1ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\8\\Social Science\\Our Pasts 3 - Vol 1\\hess1ps.pdf",
+        "bytes":  6440956,
+        "sha256":  "333ef3438f9091835fa36df61020b2316dd545b23b4803578bd7b3ebefd6a516",
+        "page_count":  78,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh109.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh109.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh109.pdf",
+        "bytes":  488708,
+        "sha256":  "7d85256e14e6c12bba71fc09c05539511a071f9d5a7221d0757cb1def805d9c2",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh110.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh110.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh110.pdf",
+        "bytes":  543382,
+        "sha256":  "155247bc357501e9cfc4c85dffaaaeb6f92daf58690720569cbebd9cb8cf737a",
+        "page_count":  20,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh108.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh108.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh108.pdf",
+        "bytes":  405019,
+        "sha256":  "1a47c2484539ac27b591363d5530f47761080a26ac9bbc9fbd43c1578d9cc202",
+        "page_count":  17,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh111.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh111.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh111.pdf",
+        "bytes":  182302,
+        "sha256":  "918b43f43dd4d6f98770b76da01b4680ff369ca2b62c4a43bd88d4af29480299",
+        "page_count":  9,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh112.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh112.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh112.pdf",
+        "bytes":  514744,
+        "sha256":  "cf1ce112bc0d6180b7d00b1625c9945bcc3cf9ca298f57d11ef636bb5e4e1e67",
+        "page_count":  11,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh115.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh115.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh115.pdf",
+        "bytes":  175089,
+        "sha256":  "7c6f4289c822f2974391af74b0abc7f74f02b1afa73d87990e07d3c7f710b4e9",
+        "page_count":  15,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh114.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh114.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh114.pdf",
+        "bytes":  737075,
+        "sha256":  "cdcaf090ca2db1bbae999549b5ad396d7072b9e4a9060a1ffac5f0e21593c8dc",
+        "page_count":  33,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh1a2.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh1a2.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh1a2.pdf",
+        "bytes":  173545,
+        "sha256":  "d55f3068f3f54c8969e6d18dba2741e2b4ef44dc056b7ae2c3f9c5d180aab7c4",
+        "page_count":  18,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh1a1.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh1a1.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh1a1.pdf",
+        "bytes":  349200,
+        "sha256":  "811b40d33ec7787b5e323415e564678697a26c2398006f93fc69a66841ae97f6",
+        "page_count":  20,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh113.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh113.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh113.pdf",
+        "bytes":  1807906,
+        "sha256":  "a62474565be6c2e806d4da95c3f26e0a9f169974b3895e8b05c926262987479b",
+        "page_count":  30,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh1an.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh1an.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh1an.pdf",
+        "bytes":  363437,
+        "sha256":  "c8f1e45d5b20d0b360108f0a5f783ddd578c4f37e732bbc9ebedf3d72b78706f",
+        "page_count":  26,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh1ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh1ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh1ps.pdf",
+        "bytes":  94421,
+        "sha256":  "d40b6d1e51fc5d1c9549b95649d063e485496a1e87361668345d81d4f9a28fe7",
+        "page_count":  4,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep102.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep102.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep102.pdf",
+        "bytes":  284171,
+        "sha256":  "5ca69b5ed10e29437f27ef2b3a0740cb93eb81b8d7af655e05dd1ad8537112ff",
+        "page_count":  7,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep101.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep101.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep101.pdf",
+        "bytes":  198119,
+        "sha256":  "9d9ce6ea2b53e5779e2f96e978e20130c94d084e81ba637ced21d1b435184f4e",
+        "page_count":  5,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep104.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep104.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep104.pdf",
+        "bytes":  125102,
+        "sha256":  "def299852aee07f3457ad40646c7d0f00457f3e7349fb9c65c1386ce72396e78",
+        "page_count":  7,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep105.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep105.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep105.pdf",
+        "bytes":  72540,
+        "sha256":  "361c5078ec06b4e864086b2b3a258435e427b9b87a0e5218c1c5a1ae3d691471",
+        "page_count":  7,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep106.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep106.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep106.pdf",
+        "bytes":  72000,
+        "sha256":  "8a3513f2298f53fae4648288f2434b7508a35ef03483c77b5a733e49374582d9",
+        "page_count":  8,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep107.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep107.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep107.pdf",
+        "bytes":  97747,
+        "sha256":  "360421f779e69c2afd06cc20b86cb4c534e53700e3e7ea4c06c2028bd58d14f2",
+        "page_count":  9,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep108.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep108.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep108.pdf",
+        "bytes":  152234,
+        "sha256":  "39f9e7ce66135ff9cd7358ec4c86c8a72e74d4c4534b98005a164d61c6a4210c",
+        "page_count":  4,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep109.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep109.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep109.pdf",
+        "bytes":  71598,
+        "sha256":  "fed358eeff11eebb29b0aed656025b23adf2c27220161fb01907c5d5141ada5e",
+        "page_count":  3,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep103.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep103.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep103.pdf",
+        "bytes":  3250551,
+        "sha256":  "ed6aeae5f081b90dbeb77291f5417c372a253d4c10617b34b740e9a79145143e",
+        "page_count":  7,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep111.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep111.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep111.pdf",
+        "bytes":  80298,
+        "sha256":  "1b5c1bc4e4341839a22c9822a88725185e7bc4c9e66891f3bcf74ac61f7d635a",
+        "page_count":  3,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep110.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep110.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep110.pdf",
+        "bytes":  59982,
+        "sha256":  "2cb84ec664fbf6abbbb0dd1689abf63a5a2baa5b0bd1511667d9fa048f257d1f",
+        "page_count":  4,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep112.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep112.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep112.pdf",
+        "bytes":  206991,
+        "sha256":  "c1cd78d0380b97f1a820e0d1084a80120ac44aa24e9fcbfd894f0fa0d391ba4f",
+        "page_count":  3,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep113.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep113.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep113.pdf",
+        "bytes":  59722,
+        "sha256":  "f80615b3ae01422ce550d30f167620915be23c96acf15ab3c4d421ebd7fcabba",
+        "page_count":  5,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep114.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep114.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep114.pdf",
+        "bytes":  65762,
+        "sha256":  "291b7c7dc41fcfe701607fd6a274b628cc640045c1431adfdbf46a36bb889b1a",
+        "page_count":  6,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep1a1.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep1a1.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep1a1.pdf",
+        "bytes":  269198,
+        "sha256":  "58b82dee84079c80aff8dad7949764f73b5e6b927e903d34a30cd2a1cc2ea5ab",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep115.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep115.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep115.pdf",
+        "bytes":  482714,
+        "sha256":  "283f6b31abbae786d8e531931b38bd675f9659e7f43a6d89b3174723b6fcc59f",
+        "page_count":  8,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/9th-Science-Problems.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/9th-Science-Problems.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\9th-Science-Problems.pdf",
+        "bytes":  7632283,
+        "sha256":  "c9e740075b5140bfd69a620d73a994d909b2b511c10819197c4b0c2fc1d62b78",
+        "page_count":  183,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep1a2.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep1a2.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep1a2.pdf",
+        "bytes":  189352,
+        "sha256":  "a0d9ff33c63407fc8c71acc42819c234e6c51305e723503e199b15ae5f480c70",
+        "page_count":  12,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep1a3.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep1a3.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep1a3.pdf",
+        "bytes":  53781,
+        "sha256":  "191220409c114fc6dbcf7e61a99ef8be4511e925cf0695dcbd2f391f60c09910",
+        "page_count":  2,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep1ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep1ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep1ps.pdf",
+        "bytes":  106822,
+        "sha256":  "54d6ad5b71e3c5855842b8192ce8af653dd15d26c461b72509d1e5c1e69d980e",
+        "page_count":  7,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep1cc.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep1cc.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep1cc.pdf",
+        "bytes":  598759,
+        "sha256":  "ee30058fe195c77b298cdf5dc5eb26b7b17b2d6ce7b7688d3918a3c837896827",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieqp101.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieqp101.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieqp101.pdf",
+        "bytes":  39298,
+        "sha256":  "6f966a5b4e655ee02ace77e784230f8d89bcbc430e2f7a760926e3a59e4a07f1",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/9th-Mathematics.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/9th-Mathematics.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\9th-Mathematics.pdf",
+        "bytes":  12318878,
+        "sha256":  "90f60fd120fc5585f654eb1c26f5898f0e884d6f50ea11b6fcb7016ab2e4bea2",
+        "page_count":  356,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Mathematics/iemh101.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Mathematics/iemh101.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Mathematics\\iemh101.pdf",
+        "bytes":  19248236,
+        "sha256":  "cab0c2040c18853d492df79fb244aa6c1b7302ecd2545d4cf782a5f237dfecab",
+        "page_count":  30,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc103.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc103.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc103.pdf",
+        "bytes":  1346683,
+        "sha256":  "b9e260ca9e8f0efba54e3c266d38b638fbe616b831913f0966b5385509114519",
+        "page_count":  15,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc104.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc104.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc104.pdf",
+        "bytes":  527153,
+        "sha256":  "b285ba5eae4edf70038dbead856f667b7c4db268a170e931ef50716fd995e702",
+        "page_count":  11,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science Problems/ieep1an.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science%20Problems/ieep1an.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science Problems\\ieep1an.pdf",
+        "bytes":  8351701,
+        "sha256":  "f68c942ff6899831c8e701ef045ddfeb644912142423b13b13717e44f502c52a",
+        "page_count":  62,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc106.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc106.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc106.pdf",
+        "bytes":  1049032,
+        "sha256":  "0fef379a2278227bb6faa15a413976fe93f3af5aa2dc942c7a5c38e5d0c0c11e",
+        "page_count":  12,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc107.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc107.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc107.pdf",
+        "bytes":  1336820,
+        "sha256":  "63fab7667abe743746af64849bdbfe48bffd190f88d314fdb79201d0f9af6190",
+        "page_count":  18,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc108.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc108.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc108.pdf",
+        "bytes":  1053022,
+        "sha256":  "4f637c43c3067445b99d6bcc621355be7f457be0b606d5339038921db1270e3c",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc102.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc102.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc102.pdf",
+        "bytes":  13063334,
+        "sha256":  "390dd6f1dfec7dc35ceb5ef0e9418caf099abd2d04653626ce4bbd1dd7d3c35a",
+        "page_count":  17,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc105.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc105.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc105.pdf",
+        "bytes":  12722097,
+        "sha256":  "7996e9dfce102e8b812e425d508543f48a3dded914d7b1b6a3dee59c39b06855",
+        "page_count":  11,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc110.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc110.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc110.pdf",
+        "bytes":  823731,
+        "sha256":  "736089c744d642464ee3ed8226a17c37d0ae845266bb69bb5418ad727980c567",
+        "page_count":  15,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc111.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc111.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc111.pdf",
+        "bytes":  651399,
+        "sha256":  "1897310292875bfae393ff575903df069ce945e3a934bce0a991816a295b9779",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc112.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc112.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc112.pdf",
+        "bytes":  2063910,
+        "sha256":  "a94212699eb1f729866ee18c4218002f4c45a8ba60aff3b3f5b9484bf07ed221",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc113.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc113.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc113.pdf",
+        "bytes":  718568,
+        "sha256":  "0c571969b616663b38f00ab22341b6618d01e58439b4387b548ec795256576cf",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc115.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc115.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc115.pdf",
+        "bytes":  570852,
+        "sha256":  "b562b1a49f77bacce4187e3584f0878cc105aaa3104a6b4f4e6196f7785b0771",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc1an.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc1an.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc1an.pdf",
+        "bytes":  84366,
+        "sha256":  "07d9384f7266cb0682649018f2fa3347f19381ff9c8cfc50cf7987bc3a855d95",
+        "page_count":  3,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc1cc.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc1cc.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc1cc.pdf",
+        "bytes":  17798,
+        "sha256":  "f615caf14e89cb6e7ca93f155520bfb03e669bfc5b0ddba3dd377494204a5527",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc1ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc1ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc1ps.pdf",
+        "bytes":  2189796,
+        "sha256":  "9eaf6dde70ef78029935d9e29edeb1f6a5b3e6218dbbad38b8ff0b17fceaf342",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc101.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc101.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc101.pdf",
+        "bytes":  19328451,
+        "sha256":  "a12668d6c162bc0849a015dc8294cdb390f4dd0fd8dd8a757a74e892aefb641f",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Contemporary India 1/iess101.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Contemporary%20India%201/iess101.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Contemporary India 1\\iess101.pdf",
+        "bytes":  800764,
+        "sha256":  "b4ae86a29cefa93c1864e08ddcbe02a33c2bdf7b07ee2be529e8e063816509d0",
+        "page_count":  6,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc109.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc109.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc109.pdf",
+        "bytes":  17824803,
+        "sha256":  "7a20b091eb78edfb7b7afce3bd50d142675bfd97383fd59b221e92e111a56319",
+        "page_count":  17,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/iesc114.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/iesc114.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\iesc114.pdf",
+        "bytes":  10645419,
+        "sha256":  "bf214e31bb1a563f1b8083e0ea2ca66a5de712324b8f440f64ab58e2dbab806c",
+        "page_count":  14,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Contemporary India 1/iess103.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Contemporary%20India%201/iess103.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Contemporary India 1\\iess103.pdf",
+        "bytes":  1329196,
+        "sha256":  "7adcc29a56ea7e51e13cd70c601aa9f12abe8103162ef7088246aa882855bf05",
+        "page_count":  9,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Contemporary India 1/iess104.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Contemporary%20India%201/iess104.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Contemporary India 1\\iess104.pdf",
+        "bytes":  982486,
+        "sha256":  "61c593d155ca1e888ace794794437c4ca190ad3bdfd10b19e256e23ca6bd9636",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Contemporary India 1/iess105.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Contemporary%20India%201/iess105.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Contemporary India 1\\iess105.pdf",
+        "bytes":  561975,
+        "sha256":  "91f434aeaa747550dcb91ba72480132153e4cbc95807a802a80207a3f1b8de23",
+        "page_count":  11,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Contemporary India 1/iess1cc.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Contemporary%20India%201/iess1cc.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Contemporary India 1\\iess1cc.pdf",
+        "bytes":  25267,
+        "sha256":  "d66a7f9e5d90bb3d2d4890fc0c9e47ebf12676aef1e6cdcabc873e6c973d9c22",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Contemporary India 1/iess106.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Contemporary%20India%201/iess106.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Contemporary India 1\\iess106.pdf",
+        "bytes":  747808,
+        "sha256":  "577175d3faff5590c10142310721b2c68ff58bdf1e9c2bd9171b105e3c94cdd1",
+        "page_count":  10,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Contemporary India 1/iess1ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Contemporary%20India%201/iess1ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Contemporary India 1\\iess1ps.pdf",
+        "bytes":  1338812,
+        "sha256":  "b47935c89788a71113412d03efca53d633b7e34d365e7bff6c7487f1113dc339",
+        "page_count":  10,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Democratic Politics/iess401.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Democratic%20Politics/iess401.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Democratic Politics\\iess401.pdf",
+        "bytes":  2513826,
+        "sha256":  "6aceb2ecfefd37afe652279efa8bfa5789514b7629286fc0ea8ed8d0bfac9a4a",
+        "page_count":  21,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Contemporary India 1/9th-Contemporary-India.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Contemporary%20India%201/9th-Contemporary-India.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Contemporary India 1\\9th-Contemporary-India.pdf",
+        "bytes":  13360470,
+        "sha256":  "a82531108421ab5389b3bc0f8a0356c0fbd711b2b63b72d9775fc6f316aa040b",
+        "page_count":  73,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Democratic Politics/iess403.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Democratic%20Politics/iess403.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Democratic Politics\\iess403.pdf",
+        "bytes":  1537421,
+        "sha256":  "40dc9e830d25c49a41286175b4c06edf5286ba3d2b81b3a5811d1daa57459527",
+        "page_count":  16,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Science/9th-Science.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Science/9th-Science.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Science\\9th-Science.pdf",
+        "bytes":  35221023,
+        "sha256":  "6ebd0a14425fd6b5b38798a8c761c24300d01c08db6d07770cf98b41acafc259",
+        "page_count":  232,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Democratic Politics/iess402.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Democratic%20Politics/iess402.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Democratic Politics\\iess402.pdf",
+        "bytes":  4318306,
+        "sha256":  "3e7e1f62efa08c609e115bd0e10677394de12ac4dc7e23c986da9cbfe0ea73ac",
+        "page_count":  18,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Democratic Politics/iess404.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Democratic%20Politics/iess404.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Democratic Politics\\iess404.pdf",
+        "bytes":  2828410,
+        "sha256":  "39dbca8e584e0d5df147166a3be48b7d0e73a1cfde1b242d887f4d527226ea5d",
+        "page_count":  22,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Democratic Politics/iess405.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Democratic%20Politics/iess405.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Democratic Politics\\iess405.pdf",
+        "bytes":  1658075,
+        "sha256":  "e0e6b8bde4fab628d0af521703c380613bc4c20816238de089880edbdc114627",
+        "page_count":  18,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Democratic Politics/iess4cc.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Democratic%20Politics/iess4cc.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Democratic Politics\\iess4cc.pdf",
+        "bytes":  52354,
+        "sha256":  "290fe8feedfee16171a65a94475e4404f209b5d2d86bb1a183cd8c769ca46b5d",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Democratic Politics/iess406.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Democratic%20Politics/iess406.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Democratic Politics\\iess406.pdf",
+        "bytes":  1279927,
+        "sha256":  "f9bcadd5b251fc1b8a092e056846940cf8d5e39880965e1dfb7ed458d9f0d82b",
+        "page_count":  17,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Democratic Politics/iess4ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Democratic%20Politics/iess4ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Democratic Politics\\iess4ps.pdf",
+        "bytes":  104828,
+        "sha256":  "3790781dd38da44770ada391d59e14d2a9b3ae6ac4cca0f032e9e9d6e66d48a4",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Economics/9th-Economics.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Economics/9th-Economics.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Economics\\9th-Economics.pdf",
+        "bytes":  2334343,
+        "sha256":  "b7b2dce33b293003415dc37d65689abd9784e9f0b661b9eb2e71b16551b6a24f",
+        "page_count":  68,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Economics/iess202.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Economics/iess202.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Economics\\iess202.pdf",
+        "bytes":  655238,
+        "sha256":  "73b2cbef34062accc1b22f2e40134d6d89169a31ebf924bcd9e608b29fb776df",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Economics/iess201.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Economics/iess201.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Economics\\iess201.pdf",
+        "bytes":  736463,
+        "sha256":  "7628f6dd724549d879e04c8cbb2977d2a58539fbb11e516a8d2e53120f978a4a",
+        "page_count":  15,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Contemporary India 1/iess102.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Contemporary%20India%201/iess102.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Contemporary India 1\\iess102.pdf",
+        "bytes":  18986194,
+        "sha256":  "150e948e537764e7e05e1c147c6cad0405e4dfded0342e46cbb0cf09eaa831c4",
+        "page_count":  10,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Economics/iess203.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Economics/iess203.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Economics\\iess203.pdf",
+        "bytes":  640081,
+        "sha256":  "dacf7b50a6274cdbfc7c462eb2bddea6be59f06d151b0289cef65598ed037e09",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Economics/iess2cc.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Economics/iess2cc.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Economics\\iess2cc.pdf",
+        "bytes":  25131,
+        "sha256":  "31a91c72745e9b93ba608d4754183733814cf70f52c515f8f9d63849de892cd8",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Economics/iess204.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Economics/iess204.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Economics\\iess204.pdf",
+        "bytes":  577102,
+        "sha256":  "74840a0f4ca824c741ca74dcdde087da6fa8dea19eb7aecfeb5672a283e4f485",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Economics/iess2ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Economics/iess2ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Economics\\iess2ps.pdf",
+        "bytes":  824460,
+        "sha256":  "6808df81b910872a0c03ef9a8c9b4c736baa59e94c7e9fd94aca9b0cacbabdc9",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Democratic Politics/9th-Democratic-Politics.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Democratic%20Politics/9th-Democratic-Politics.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Democratic Politics\\9th-Democratic-Politics.pdf",
+        "bytes":  10486392,
+        "sha256":  "302a202f1df3c8f96508d8033e379bfcbe99ea4e1e4d4d233e8cb3c208e821d8",
+        "page_count":  114,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Indian \u0026 the contemporary world 1/iess302.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Indian%20%26%20the%20contemporary%20world%201/iess302.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Indian \u0026 the contemporary world 1\\iess302.pdf",
+        "bytes":  1671134,
+        "sha256":  "59bb3519d7b4ef3528386c4b93a2c1e566dc2d4beece1574398c1995ccce4dd4",
+        "page_count":  24,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Indian \u0026 the contemporary world 1/iess303.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Indian%20%26%20the%20contemporary%20world%201/iess303.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Indian \u0026 the contemporary world 1\\iess303.pdf",
+        "bytes":  1552035,
+        "sha256":  "8dd74d738b086beb2d5eedd7c5b0014a1ba400bf34958b37a5c8cb7e4dfd6033",
+        "page_count":  26,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Indian \u0026 the contemporary world 1/iess301.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Indian%20%26%20the%20contemporary%20world%201/iess301.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Indian \u0026 the contemporary world 1\\iess301.pdf",
+        "bytes":  1208854,
+        "sha256":  "0fb8571d04fef2e99e810f2c53410dfae676dc2e67fbc84c248a7e48a5e1eea7",
+        "page_count":  24,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Indian \u0026 the contemporary world 1/iess305.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Indian%20%26%20the%20contemporary%20world%201/iess305.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Indian \u0026 the contemporary world 1\\iess305.pdf",
+        "bytes":  915112,
+        "sha256":  "6cb66decbf44f49598a7fd170f5921fb090f2f7fae75164ac0db0f8727204187",
+        "page_count":  20,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Indian \u0026 the contemporary world 1/iess306.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Indian%20%26%20the%20contemporary%20world%201/iess306.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Indian \u0026 the contemporary world 1\\iess306.pdf",
+        "bytes":  1066299,
+        "sha256":  "394651f529403017de881f7a40fa9f329781e25bbe07de071c118de03d1313f1",
+        "page_count":  22,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Indian \u0026 the contemporary world 1/iess3cc.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Indian%20%26%20the%20contemporary%20world%201/iess3cc.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Indian \u0026 the contemporary world 1\\iess3cc.pdf",
+        "bytes":  23886,
+        "sha256":  "e469c72139600035262d9ebf7f583b3753163722625300479e6f6c63a22c87c8",
+        "page_count":  1,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Indian \u0026 the contemporary world 1/iess304.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Indian%20%26%20the%20contemporary%20world%201/iess304.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Indian \u0026 the contemporary world 1\\iess304.pdf",
+        "bytes":  1864920,
+        "sha256":  "c8be702895f37c42bd4f7a629707ae7230e4a07e9c9e350e66a84f65c2cb9a43",
+        "page_count":  22,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Indian \u0026 the contemporary world 1/iess307.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Indian%20%26%20the%20contemporary%20world%201/iess307.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Indian \u0026 the contemporary world 1\\iess307.pdf",
+        "bytes":  1395297,
+        "sha256":  "cdd18ac78ca4feeab8bb93f54e8449acf965141163379bc816f1c791b1f20b81",
+        "page_count":  20,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Indian \u0026 the contemporary world 1/iess3ps.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Indian%20%26%20the%20contemporary%20world%201/iess3ps.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Indian \u0026 the contemporary world 1\\iess3ps.pdf",
+        "bytes":  1035562,
+        "sha256":  "68cd946e16bf6ff88d9b170877e10da6c488781ed9f1ee831ded039fe4d05eb6",
+        "page_count":  13,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    },
+    {
+        "source_path":  "unmerged/9/Social Science/Indian \u0026 the contemporary world 1/9th-Indian-and-the-Contemporary-World-1.pdf",
+        "source_url":  "https://raw.githubusercontent.com/avallark/NCERT-TextBooks/master/unmerged/9/Social%20Science/Indian%20%26%20the%20contemporary%20world%201/9th-Indian-and-the-Contemporary-World-1.pdf",
+        "local_path":  "EDUCATION_DATA\\NCERT\\COMMUNITY_ARCHIVES\\avallark_NCERT_TextBooks\\unmerged\\9\\Social Science\\Indian \u0026 the contemporary world 1\\9th-Indian-and-the-Contemporary-World-1.pdf",
+        "bytes":  9491050,
+        "sha256":  "faba594423c2d60e067b83d75ab066f515cee2e8e9ab1c96277b72ff8b62b7e5",
+        "page_count":  172,
+        "status":  "VERIFIED",
+        "repository":  "avallark/NCERT-TextBooks"
+    }
+]
