@@ -1,5 +1,4 @@
-@'
-# Large educational datasets
+﻿# Large educational datasets
 EDUCATION_DATA/
 scratch/
 
@@ -27,4 +26,3 @@ env/
 # System files
 .DS_Store
 Thumbs.db
-'@ | Set-Content .gitignore
